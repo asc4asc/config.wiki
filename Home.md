@@ -1,0 +1,2 @@
+Branch:
+fai-server-works1 is the working branch of faiserver. It works only with the correct macs because server name must be correct during installation. It is fixed in the config files. Class names ... must be optimised.
